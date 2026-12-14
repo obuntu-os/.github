@@ -12,7 +12,7 @@ We strip out legacy GNOME and XFCE bloat, block Canonical, browser and CLI telem
 
 <img src="../assets/obuntu-desktop.png" alt="Obuntu desktop running Hyprland, Quickshell top bar, 36px obsidian dock, dark Thunar, Foot terminal and welcome notification" width="100%">
 
-**[Website](https://obuntu-os.github.io/obuntu/)** · **[Download ISO](https://obuntu-os.github.io/obuntu/download/)** · **[Try in Browser](https://obuntu-os.github.io/obuntu/try/?boot=1)** · **[Security & Compliance](https://obuntu-os.github.io/obuntu/security/)** · **[Latest Release](https://github.com/obuntu-os/obuntu/releases/latest)**
+**[Website](https://obuntu.dev/)** · **[Download ISO](https://obuntu.dev/download/)** · **[Try in Browser](https://obuntu.dev/try/?boot=1)** · **[Security & Compliance](https://obuntu.dev/security/)** · **[Latest Release](https://github.com/obuntu-os/obuntu/releases/latest)**
 
 ---
 
